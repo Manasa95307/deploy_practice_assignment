@@ -1,0 +1,57 @@
+.App {
+  background: linear-gradient(135deg, #4d4457, #415371);
+  min-height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column; /* Stack heading + cards vertically */
+  justify-content: center;
+  align-items: center;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+  box-sizing: border-box;
+}
+
+/* Centered heading */
+.name {
+  font-size: 48px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* Flex row for cards */
+.cards-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 30px;
+  flex-wrap: wrap; /* Responsive: stack on smaller screens */
+}
+
+.card1, .card2, .card3 {
+  background: rgb(204, 198, 198);
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 25px;
+  max-width: 300px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card1:hover, .card2:hover, .card3:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card1 h2, .card2 h2, .card3 h2 {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.card1 p, .card2 p, .card3 p {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+}
